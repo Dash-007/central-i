@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy / ruff / black
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+*.env.local
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+.eslintcache
+
+# Docker
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML artifacts
+ml/models/*.pt
+ml/models/*.bin
+ml/models/*.safetensors
+*.pkl
+
+# Data (never commit user cognitive data)
+data/
+*.db
+*.sqlite3
